@@ -588,15 +588,6 @@ const games = [
     
   },
   {
-    "name": "Jetpack Joyride",
-    "id": "jetpack",
-    "thumbnail": "jetpack.png",
-    "description": "Suit up with a selection of cool jetpacks and test your reflexes in an endless lab run!",
-    "categories": ["Endless", "Arcade"],
-    "added": "2026-05-24",
-    
-  },
-  {
     "name": "Hollow Knight",
     "id": "hollowknight",
     "thumbnail": "hollowknight.png",
@@ -777,15 +768,6 @@ const games = [
     
   },
   {
-    "name": "Slope 2",
-    "id": "slope2",
-    "thumbnail": "slope2.png",
-    "description": "The fast-paced sequel with new obstacles and tighter steering control.",
-    "categories": ["Arcade", "Skill"],
-    "added": "2026-05-24",
-    
-  },
-  {
     "name": "Slope",
     "id": "slope",
     "thumbnail": "slope.png",
@@ -809,15 +791,6 @@ const games = [
     "thumbnail": "poker.png",
     "description": "Bluff, bet, and raise your way to taking down the whole table.",
     "categories": ["Cards", "Casino"],
-    "added": "2026-05-24",
-    
-  },
-  {
-    "name": "Paper Minecraft",
-    "id": "papermc",
-    "thumbnail": "papermc.png",
-    "description": "A 2D side-scrolling adaptation of the beloved crafting and survival game.",
-    "categories": ["Survival", "Crafting"],
     "added": "2026-05-24",
     
   },
@@ -948,7 +921,6 @@ const collections = [
     "Minecraft Parkour 2",
     "Minecraft Parkour GOD MODE",
     "Minecraft Tower Defense",
-    "Paper Minecraft",
     "Eaglercraft 1.12",
     "Block Craft Parkour",
     "Diamond Clicker",
@@ -967,18 +939,6 @@ const collections = [
   ].includes(g.name)
 },
 
-{
-  name: "Slope Collection",
-  desc: "Fast-paced neon rolling games that test your reflexes",
-  thumbnails: "slope.png",
-  filter: g => [
-    "Slope",
-    "Slope 2",
-    "Slope 3"
-  ].includes(g.name)
-},
-
-{
   name: "Arcade Collection",
   desc: "Quick, addictive arcade games packed with action",
   thumbnails: "pacman.png",
@@ -989,7 +949,6 @@ const collections = [
     "Tomb of the Mask",
     "Crossy Road",
     "Doodle Jump",
-    "Jetpack Joyride",
     "Hole.io",
     "Drift Boss",
     "Google Snake Game",
@@ -1092,7 +1051,6 @@ const collections = [
     "Fruit Ninja",
     "Temple Run 2",
     "Angry Birds",
-    "Jetpack Joyride",
     "Crossy Road",
     "Doodle Jump",
     "Cut the Rope",
@@ -1122,7 +1080,6 @@ const collections = [
     "Slope",
     "Pac-Man",
     "Crossy Road",
-    "Jetpack Joyride"
   ].includes(g.name)
 },
 ];
