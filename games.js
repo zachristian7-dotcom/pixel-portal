@@ -364,15 +364,6 @@ const games = [
     
   },
   {
-    name: "Eaglercraft 1.12",
-    id: "Eaglercraft1.12",
-    thumbnail: "eaglercraft.png",
-    description: "Explore, build, and survive in a pixelated sandbox world.",
-    categories: ["Sandbox", "Adventure"],
-    added: "2026-05-22",
-    
-  },
-  {
     name: "Wordle",
     id: "clwordle",
     thumbnail: "wordle.png",
@@ -615,15 +606,6 @@ const games = [
     
   },
   {
-    "name": "Doge Miner",
-    "id": "dogeminer",
-    "thumbnail": "dogeminer.png",
-    "description": "Mine vast amounts of Dogecoin and fund your trip to the moon!",
-    "categories": ["Clicker", "Idle"],
-    "added": "2026-05-24",
-    
-  },
-  {
     "name": "Cut the Rope",
     "id": "cuttherope",
     "thumbnail": "cuttherope.png",
@@ -705,47 +687,11 @@ const games = [
     
   },
   {
-    "name": "WorldGuessr",
-    "id": "worldguessr",
-    "thumbnail": "worldguessr.png",
-    "description": "Look around and use geographic clues to guess where you are in the world!",
-    "categories": ["Geography", "Puzzle"],
-    "added": "2026-05-24",
-    
-  },
-  {
     "name": "Temple Run 2",
     "id": "templerun2",
     "thumbnail": "templerun2.png",
     "description": "Navigate perilous cliffs, zip lines, mines and forests as you escape with the cursed idol!",
     "categories": ["Endless", "Action"],
-    "added": "2026-05-24",
-    
-  },
-  {
-    "name": "Henry Stickmin 3: Stealing the Diamond",
-    "id": "stickmin3",
-    "thumbnail": "stickmin3.png",
-    "description": "Choose your choices carefully to pull off the ultimate diamond heist!",
-    "categories": ["Adventure", "Funny"],
-    "added": "2026-05-24",
-    
-  },
-  {
-    "name": "Henry Stickmin 2: Escaping the Prison",
-    "id": "stickmin2",
-    "thumbnail": "stickmin2.png",
-    "description": "Use unique tools and questionable logic to break out of your jail cell!",
-    "categories": ["Adventure", "Funny"],
-    "added": "2026-05-24",
-    
-  },
-  {
-    "name": "Henry Stickmin 1: Breaking the Bank",
-    "id": "stickmin",
-    "thumbnail": "stickmin.png",
-    "description": "The classic game where it all started. Find a way into the vault!",
-    "categories": ["Adventure", "Funny"],
     "added": "2026-05-24",
     
   },
@@ -830,15 +776,6 @@ const games = [
     "added": "2026-05-24",
     
   },
-  {
-    "name": "Fruit Ninja",
-    "id": "clfruitninja",
-    "thumbnail": "fruitninja.png",
-    "description": "Use your mouse to slice different fruits (but make sure to avoid bombs!)",
-    "categories": ["Arcade", "Classics"],
-    "added": "2026-05-25",
-    
-  },
   { name: "PolyTrack",
     id: "polytrack",
     thumbnail: "polytrack.png",
@@ -921,30 +858,17 @@ const collections = [
     "Minecraft Parkour 2",
     "Minecraft Parkour GOD MODE",
     "Minecraft Tower Defense",
-    "Eaglercraft 1.12",
     "Block Craft Parkour",
     "Diamond Clicker",
     "Minecraft Case Simulator"
   ].includes(g.name)
 },
-
-{
-  name: "Henry Stickmin Collection",
-  desc: "Classic Henry Stickmin adventures and escape missions",
-  thumbnails: "stickmin.png",
-  filter: g => [
-    "Henry Stickmin 1: Breaking the Bank",
-    "Henry Stickmin 2: Escaping the Prison",
-    "Henry Stickmin 3: Stealing the Diamond"
-  ].includes(g.name)
-},
-
+   {
   name: "Arcade Collection",
   desc: "Quick, addictive arcade games packed with action",
   thumbnails: "pacman.png",
   filter: g => [
     "Pac-Man",
-    "Fruit Ninja",
     "Geometry Dash Lite",
     "Tomb of the Mask",
     "Crossy Road",
@@ -978,7 +902,6 @@ const collections = [
     "Angry Birds",
     "Trivia Crack",
     "There is No Game",
-    "WorldGuessr",
     "Jellydad Hero",
     "Chess"
   ].includes(g.name)
@@ -1000,7 +923,6 @@ const collections = [
   thumbnails: "cookieclicker.png",
   filter: g => [
     "Cookie Clicker",
-    "Doge Miner",
     "Capybara Clicker",
     "Diamond Clicker",
     "Spacebar Clicker",
@@ -1024,9 +946,6 @@ const collections = [
     "Duck Life 3: Evolution",
     "Duck Life 4",
     "Duck Life 5: Treasure Hunt",
-    "Henry Stickmin 1: Breaking the Bank",
-    "Henry Stickmin 2: Escaping the Prison",
-    "Henry Stickmin 3: Stealing the Diamond",
     "Papa's Pizzeria",
     "Papa's Burgeria",
     "Papa's Freezeria",
@@ -1046,9 +965,8 @@ const collections = [
 {
   name: "Mobile Classics",
   desc: "Iconic mobile games that defined phones and tablets",
-  thumbnails: "fruitninja.png",
+  thumbnails: "templerun2.png",
   filter: g => [
-    "Fruit Ninja",
     "Temple Run 2",
     "Angry Birds",
     "Crossy Road",
@@ -1063,7 +981,7 @@ const collections = [
 
 {
   name: "Big Z's Favorites",
-  desc: "Handpicked favorites from Big Z himself",
+  desc: "Handpicked favorites from Big Z themself",
   thumbnails: "undertale.png",
   filter: g => [
     "Undertale",
@@ -1073,9 +991,7 @@ const collections = [
     "Minecraft Parkour GOD MODE",
     "Duck Life",
     "Geometry Dash Lite",
-    "Fruit Ninja",
     "Retro Bowl",
-    "Henry Stickmin 3: Stealing the Diamond",
     "Cookie Clicker",
     "Slope",
     "Pac-Man",
