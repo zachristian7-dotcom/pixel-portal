@@ -175,15 +175,6 @@ const games = [
   
 },
 {
-  name: "Minecraft Tower Defense",
-  id: "MINECRAFTTOWERDEFENSE",
-  thumbnail: "minecrafttowerdefense.png",
-  description: "Defend your base using Minecraft-themed traps and towers.",
-  categories: ["Strategy", "Minecraft"],
-  added: "2026-04-28",
-  
-},
-{
   name: "Maze",
   id: "maze",
   thumbnail: "maze.png",
@@ -783,7 +774,63 @@ const games = [
     categories: ["Racing", "Arcade"],
     added: "2026-05-27",
     
+  },
+   { name: "Sprinter",
+    id: "sprinter",
+    thumbnail: "sprinter.png",
+    description: "Quite literally just sprint and win.",
+    categories: ["Racing", "Arcade", "Sports"],
+    added: "2026-12-21",
+  },
+   { name: "Bloxorz",
+    id: "bloxorz",
+    thumbnail: "bloxorz.png",
+    description: "Rotate your block to fit the puzzle! Make sure not to fall off.",
+    categories: ["Puzzle"],
+    added: "2026-12-21",
+    
+  },
+   { name: "Baldi's Basics",
+    id: "baldis-basics",
+    thumbnail: "baldis-basics.png",
+    description: "Run around the school picking up 7 Notebooks! Make sure to watch out for Baldi and the others!",
+    categories: ["Horror", "Puzzle", "Arcade", "Classics"],
+    added: "2026-12-21",
+    
+  },
+   { name: "Plague Inc.",
+    id: "plague-inc",
+    thumbnail: "plague-inc.png",
+    description: "Infect the world!",
+    categories: ["Strategy", "Classics"],
+    added: "2026-12-21",
+    
+  },
+   { name: "Minecraft Rust Edition",
+    id: "minecraft-rust-edition",
+    thumbnail: "minecraft-rust-edition.png",
+    description: "A more up-to-date version of Minecraft. Runs at up to 60 fps even on old computers!",
+    categories: ["Minecraft"],
+    added: "2026-12-21",
+    
+  },
+   { name: "Minecraft Legacy Webassembly Build",
+    id: "minecraft-legacy-webassembly",
+    thumbnail: "minecraft-legacy-assembly.png",
+    description: "A more classic version of Minecraft.",
+    categories: ["Minecraft"],
+    added: "2026-12-21",
+    
   }
+   { name: "Hollow Knight: Silksong",
+    id: "silksong",
+    thumbnail: "silksong.png",
+    description: "The sequel to Hollow Knight! Follow Hornet as she explores Pharloom!",
+    categories: ["Sequels"],
+    added: "2026-12-21",
+    
+  }
+
 ];
 
 const collections = [
@@ -857,7 +904,6 @@ const collections = [
     "Minecraft Parkour 1",
     "Minecraft Parkour 2",
     "Minecraft Parkour GOD MODE",
-    "Minecraft Tower Defense",
     "Block Craft Parkour",
     "Diamond Clicker",
     "Minecraft Case Simulator"
