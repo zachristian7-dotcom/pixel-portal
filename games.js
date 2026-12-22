@@ -781,6 +781,7 @@ const games = [
     description: "Quite literally just sprint and win.",
     categories: ["Racing", "Arcade", "Sports"],
     added: "2026-12-21",
+     new: true, 
   },
    { name: "Bloxorz",
     id: "bloxorz",
@@ -788,7 +789,7 @@ const games = [
     description: "Rotate your block to fit the puzzle! Make sure not to fall off.",
     categories: ["Puzzle"],
     added: "2026-12-21",
-    
+    new: true,
   },
    { name: "Baldi's Basics",
     id: "baldis-basics",
@@ -796,6 +797,7 @@ const games = [
     description: "Run around the school picking up 7 Notebooks! Make sure to watch out for Baldi and the others!",
     categories: ["Horror", "Puzzle", "Arcade", "Classics"],
     added: "2026-12-21",
+     new: true,
     
   },
    { name: "Plague Inc.",
@@ -804,6 +806,7 @@ const games = [
     description: "Infect the world!",
     categories: ["Strategy", "Classics"],
     added: "2026-12-21",
+     new: true,
     
   },
    { name: "Minecraft Rust Edition",
@@ -812,6 +815,7 @@ const games = [
     description: "A more up-to-date version of Minecraft. Runs at up to 60 fps even on old computers!",
     categories: ["Minecraft"],
     added: "2026-12-21",
+     new: true,
     
   },
    { name: "Minecraft Legacy Webassembly Build",
@@ -820,6 +824,7 @@ const games = [
     description: "A more classic version of Minecraft.",
     categories: ["Minecraft"],
     added: "2026-12-21",
+     new: true,
     
   },
    { name: "Hollow Knight: Silksong",
@@ -828,7 +833,7 @@ const games = [
     description: "The sequel to Hollow Knight! Follow Hornet as she explores Pharloom!",
     categories: ["Sequels"],
     added: "2026-12-21",
-    
+     new: true,
   }
 
 ];
